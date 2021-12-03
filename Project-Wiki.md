@@ -80,3 +80,11 @@ Water will be refilled when empty and food will be dispensed at set times of the
 ![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/WhatsApp%20Image%202021-12-03%20at%206.06.45%20PM.jpeg)
 ## - Demo 
 Demo 1 [Link](https://drive.google.com/file/d/1ngfxHc1YyZAuZVRz9Wq4pAjel6HeNgwg/view?usp=sharing)
+
+## - References
+[HX711 and stm32](https://github.com/nimaltd/HX711) 
+[electronic parts seller #1](https://ram-e-shop.com/)
+[electronic parts seller #2](https://store.fut-electronics.com/)
+[ESP32 Telegram](https://randomnerdtutorials.com/telegram-control-esp32-esp8266-nodemcu-outputs/)
+[ESP32 Uart communication](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/uart.html)
+[stm32 and servoMotors](https://controllerstech.com/servo-motor-with-stm32/)
