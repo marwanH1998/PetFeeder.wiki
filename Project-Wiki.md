@@ -9,6 +9,7 @@ Water will be refilled when empty and food will be dispensed at set times of the
 - Telegram Notifications to refill water and food tanks.
 - Automated Water Refill.
 - Automated Food Refill.
+- Set Times for dispensing food automatically
 ## - Hardware Requirements
 - STM32  (Used for all the logic/sensors/actuators with free RTOS and interrupts)
 - ESP32  (Used as a wifi modile, to communicate between stm32 and telegram)
