@@ -79,7 +79,16 @@ Water will be refilled when empty and food will be dispensed at set times of the
 ## - Connections 2
 ![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/WhatsApp%20Image%202021-12-03%20at%206.06.45%20PM.jpeg)
 ## - Demo 
-Demo 1 [Link](https://drive.google.com/file/d/1ngfxHc1YyZAuZVRz9Wq4pAjel6HeNgwg/view?usp=sharing)
+Demo for ultrasonic and real time clock [Link](https://drive.google.com/file/d/1ngfxHc1YyZAuZVRz9Wq4pAjel6HeNgwg/view?usp=sharing)  
+
+Demo for the water solenoid valve [Link](https://drive.google.com/file/d/1YRLaozv99t5Bi9kvaYcjjHZ7MpLMmAtr/view?resourcekey). 
+
+Demo for the 5v DC [Link](https://drive.google.com/file/d/1hOTsf1hHnamgvyY9wUv3g-ecQ5YjsYzG/view?resourcekey)
+
+Demo for the servo motor [Link](https://drive.google.com/file/d/1rENHwJuJgQNq3aCMhqf0htWsmoWDkImU/view?resourcekey)
+
+Demo for weight sensor [Link](https://drive.google.com/file/d/17DasnVO54pVgVvfpmCNwtu4HX-maE9oo/view?resourcekey)
+
 
 ## - References
 [HX711 and stm32](https://github.com/nimaltd/HX711)   
