@@ -82,7 +82,7 @@ Water will be refilled when empty and food will be dispensed at set times of the
 Demo 1 [Link](https://drive.google.com/file/d/1ngfxHc1YyZAuZVRz9Wq4pAjel6HeNgwg/view?usp=sharing)
 
 ## - References
-[HX711 and stm32](https://github.com/nimaltd/HX711) 
+[HX711 and stm32](https://github.com/nimaltd/HX711) \n
 [electronic parts seller #1](https://ram-e-shop.com/)
 [electronic parts seller #2](https://store.fut-electronics.com/)
 [ESP32 Telegram](https://randomnerdtutorials.com/telegram-control-esp32-esp8266-nodemcu-outputs/)
