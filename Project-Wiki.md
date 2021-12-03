@@ -44,8 +44,20 @@ Water will be refilled when empty and food will be dispensed at set times of the
 ***
 
 -ESP32
-    We did buy thi
-s MCU from [Link to buy](https://ram-e-shop.com/product/kit-esp32-esp32s/). we used only its TX2 and RX2 to communicate with the STM32, and then send from it to telegram. For telegram, we used this library [library link](https://github.com/witnessmenow/Universal-Arduino-Telegram-Bot)
+    We did buy this MCU from [Link to buy](https://ram-e-shop.com/product/kit-esp32-esp32s/). we used only its TX2 and RX2 to communicate with the STM32, and then send from it to telegram. For telegram, we used this library [library link](https://github.com/witnessmenow/Universal-Arduino-Telegram-Bot)
+
+***
+-Servo Motor
+    We did not buy the servo motor. It was provided by the workshop in the department and its picture and more details can be found [here](https://servodatabase.com/servo/hitec/hs-300)
+***
+-Weight Sensor (load cell)
+    We did buy the weight sensor and it works with HX711 chip. The HX711 is a 24-bit analog to digital and signal conditioning module. It is designed specifically for weight scales, weight sensor and industrial control applications to interface directly with a bridge sensor. The module is based on HX711 chip. In most Load cells and weight sensors the output range of a strain gauge is very small and thus the signal needs to be amplified before processing to prevent introduction of errors. This module is used for amplifying the weight sensor and converting its analog sensor to digital one, therefore increasing the measurement accuracy.
+[HX711 buy link](https://ram-e-shop.com/product/kit-hx711-adc/)
+[load cell buy link](https://ram-e-shop.com/product/kit-load-cell-20kg/)
+***
+-Ultrasonic Sensor
+    This was provided by the lab of the course.
+
 
 
 
