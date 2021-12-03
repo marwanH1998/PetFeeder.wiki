@@ -34,10 +34,10 @@ Water will be refilled when empty and food will be dispensed at set times of the
 ![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/WhatsApp%20Image%202021-12-03%20at%205.28.52%20PM.jpeg)
 
 ## - More hardware details
-       --STM32
-                We did not buy this MCU, it was already provided by the course lab. we used this MCU as shown in the system design below.
-       --ESP32
-                We did buy this MCU from [Link to buy](https://ram-e-shop.com/product/kit-esp32-esp32s/). we used only its TX2 and RX2 to communicate with the STM32, and then send from it to telegram. For telegram, we used this library [library link](https://github.com/witnessmenow/Universal-Arduino-Telegram-Bot)
+-STM32
+    We did not buy this MCU, it was already provided by the course lab. we used this MCU as shown in the system design below.
+-ESP32
+    We did buy this MCU from [Link to buy](https://ram-e-shop.com/product/kit-esp32-esp32s/). we used only its TX2 and RX2 to communicate with the STM32, and then send from it to telegram. For telegram, we used this library [library link](https://github.com/witnessmenow/Universal-Arduino-Telegram-Bot)
 
 
 
