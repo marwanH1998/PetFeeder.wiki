@@ -76,6 +76,7 @@ Water will be refilled when empty and food will be dispensed at set times of the
 
 ## - Connections 1
 ![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/connection_1.jpeg)
-
+## - Connections 2
+![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/WhatsApp%20Image%202021-12-03%20at%206.06.45%20PM.jpeg)
 ## - Demo 
 Demo 1 [Link](https://drive.google.com/file/d/1ngfxHc1YyZAuZVRz9Wq4pAjel6HeNgwg/view?usp=sharing)
