@@ -36,8 +36,6 @@ Water will be refilled when empty and food will be dispensed at set times of the
 
 ## - More hardware details
 
-***
-
 -STM32
     We did not buy this MCU, it was already provided by the course lab. we used this MCU as shown in the system design below.
 
@@ -57,6 +55,14 @@ Water will be refilled when empty and food will be dispensed at set times of the
 ***
 -Ultrasonic Sensor
     This was provided by the lab of the course.
+***
+-Water Valve Control and 5V DC Relay Module.
+
+   We did buy the water valve solenoid, however, it had a problem which is the minimum pressure to work was 0.2 MPa which required a lot of water pressure to operate. Hence, we ordered a new one from amazon which its minimum pressure should be lower. The problem was that those specifications were not mentioned on the description of the product. We also used a 12v dc adapter to feed the relay module with 12v through the adapter's vdd.
+
+[water valve solenoid link](https://ram-e-shop.com/product/solenoid-12vdc-i/)
+[Relay module link](https://ram-e-shop.com/product/kit-m2-1relay/)
+***
 
 
 
