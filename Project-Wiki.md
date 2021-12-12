@@ -33,8 +33,65 @@ Water will be refilled when empty and food will be dispensed at set times of the
 
 ## Stm32cube configurations:
 ![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/WhatsApp%20Image%202021-12-03%20at%205.28.52%20PM.jpeg)
-## - Pin Outs
 
+- Pins Used STM to ESP32:
+```bash
+STM32     ESP32
+RX     ->  TX2  
+TX     ->  RX2
+```
+- Pins Used STM to RTC:
+```bash
+STM32     RTC
+5V     -> VDD
+GND    -> GND
+```
+- Pins Used STM to HX711:
+```bash
+STM32     HX711
+     ->  DT
+     -> CLK
+     -> VCC
+GND    -> GND
+```
+- Pins Used STM to SERVO MOTOR:
+```bash
+STM32     ESP32
+A1     -> 
+5V     -> 
+GND    -> 
+
+- Pins Used STM to RELAY:
+```bash
+STM32     RERLAY
+A1     -> 
+5V     -> 
+GND    -> 
+``````
+- Pins Used RRELAY to Water Valve:
+```bash
+RELAY     Water Valve
+12V    -> 
+GND    -> 
+```
+- Pins Used Weight Sensor to HX711:
+```bash
+STM32     HX711
+     -> E+     
+     -> E-
+     -> A-
+     -> A+
+```
+- Pins Used STM to Ultra Sonic Sensor (USS):
+```bash
+STM32     USS
+A5     ->      
+A6     -> 
+D9     -> 
+A1     -> 
+5V     -> 
+GND    -> 
+```
 ## - More hardware details
 
 -STM32
