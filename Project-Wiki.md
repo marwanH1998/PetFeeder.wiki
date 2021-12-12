@@ -45,12 +45,14 @@ TX     ->  RX2
 STM32     RTC
 5V     -> VDD
 GND    -> GND
+5V     -> SCL
+GND    -> SDA
 ```
 - Pins Used STM to HX711:
 ```bash
 STM32     HX711
      ->  DT
-     -> CLK
+     -> SCK
      -> VCC
 GND    -> GND
 ```
