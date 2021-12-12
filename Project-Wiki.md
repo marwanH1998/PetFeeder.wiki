@@ -1,4 +1,22 @@
 # PetFeeder
+- [PetFeeder](#petfeeder)
+  * [- Project Idea](#--project-idea)
+  * [- Features](#--features)
+  * [- Hardware Requirements](#--hardware-requirements)
+  * [- Software Requirements](#--software-requirements)
+  * [Stm32cube configurations:](#stm32cube-configurations-)
+  * [- More hardware details](#--more-hardware-details)
+  * [- System Design 1](#--system-design-1)
+  * [- System Design 2](#--system-design-2)
+  * [- Connections 1](#--connections-1)
+  * [- Connections 2](#--connections-2)
+  * [- Final Connections](#--final-connections)
+  * [- Finial Product](#--finial-product)
+  * [- Demo](#--demo)
+  * [- References](#--references)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 ## - Project Idea
 ![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/WhatsApp%20Image%202021-11-17%20at%206.51.38%20PM.jpeg)
 The automaic pet feeder, feeding your pet has never been easier!
