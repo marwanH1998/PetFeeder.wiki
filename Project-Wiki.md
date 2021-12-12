@@ -60,6 +60,7 @@ STM32     ESP32
 A1     -> 
 5V     -> 
 GND    -> 
+```
 
 - Pins Used STM to RELAY:
 ```bash
