@@ -37,63 +37,85 @@ Water will be refilled when empty and food will be dispensed at set times of the
 - Pins Used STM to ESP32:
 ```bash
 STM32     ESP32
-RX     ->  TX2  
-TX     ->  RX2
+RX (PB7) ->  TX2  
+TX (PA9) ->  RX2
 ```
 - Pins Used STM to RTC:
 ```bash
 STM32     RTC
-5V     -> VDD
-GND    -> GND
-5V     -> SCL
-GND    -> SDA
+5V   -> VDD
+GND  -> GND
+PA7  -> SCL
+PB4  -> SDA
 ```
 - Pins Used STM to HX711:
 ```bash
 STM32     HX711
-     ->  DT
-     -> SCK
-     -> VCC
-GND    -> GND
+PA5  ->  DT
+PA4  -> SCK
+5V   -> VCC
+GND  -> GND
+
+- Pins Used STM to second HX711:
+```bash
+STM32     HX711
+PB1  ->  DT
+PB0  -> SCK
+5V   -> VCC
+GND  -> GND
 ```
+```
+
 - Pins Used STM to SERVO MOTOR:
 ```bash
-STM32     ESP32
-A1     -> 
-5V     -> 
-GND    -> 
+STM32     SERVO
+PA0   -> PWM
+5V    -> 5V
+GND   -> GND
 ```
 
 - Pins Used STM to RELAY:
 ```bash
-STM32     RERLAY
-A1     -> 
-5V     -> 
-GND    -> 
+STM32     RELAY
+PB3     -> IN
+5V   -> VDD
+GND  -> GND
 ``````
-- Pins Used RRELAY to Water Valve:
+- Pins Used RELAY to Water Valve:
 ```bash
 RELAY     Water Valve
-12V    -> 
-GND    -> 
+Normally Closed   -> 12v
+
+- Pins Used RELAY to 12V power adapter:
+```bash
+RELAY     Power Adapter
+COMM  -> 12v
+```
+
 ```
 - Pins Used Weight Sensor to HX711:
 ```bash
-STM32     HX711
-     -> E+     
-     -> E-
-     -> A-
-     -> A+
+Weight Sensor     HX711
+RED            -> E+     
+BLACK          -> E-
+WHITE          -> A-
+GREEN          -> A+
 ```
 - Pins Used STM to Ultra Sonic Sensor (USS):
 ```bash
-STM32     USS
-A5     ->      
-A6     -> 
-D9     -> 
-A1     -> 
-5V     -> 
-GND    -> 
+STM32     USS 
+PB3     -> ECHO
+PA8     -> TRIG
+5V   -> VCC
+GND  -> GND
+```
+- Pins Used STM to Second Ultra Sonic Sensor (USS):
+```bash
+STM32     USS 
+PB6   -> ECHO
+PA10     -> TRIG
+5V   -> VCC
+GND  -> GND
 ```
 ## - More hardware details
 
