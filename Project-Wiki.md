@@ -138,9 +138,9 @@ GND    ->
 ## - Connections 2
 ![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/WhatsApp%20Image%202021-12-03%20at%206.06.45%20PM.jpeg)
 ## - Final Connections 
-![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/WhatsApp Image 2021-12-12 at 8.43.32 PM (2).jpeg)
+![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/WhatsApp%20Image%202021-12-12%20at%208.43.32 PM%20(2).jpeg)
 ## - Finial Product
-![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/WhatsApp Image 2021-12-12 at 8.48.32 PM.jpeg)
+![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/WhatsApp%20Image%202021-12-12%20at%208.48.32 PM.jpeg)
 ## - Demo 
 Demo for ultrasonic and real time clock [Link](https://drive.google.com/file/d/1ngfxHc1YyZAuZVRz9Wq4pAjel6HeNgwg/view?usp=sharing)  
 
