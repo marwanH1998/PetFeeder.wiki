@@ -33,6 +33,7 @@ Water will be refilled when empty and food will be dispensed at set times of the
 
 ## Stm32cube configurations:
 ![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/WhatsApp%20Image%202021-12-03%20at%205.28.52%20PM.jpeg)
+## Pin Outs
 
 ## - More hardware details
 
