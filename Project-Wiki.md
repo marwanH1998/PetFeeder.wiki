@@ -194,6 +194,7 @@ Demo for the servo motor [Link](https://drive.google.com/file/d/1rENHwJuJgQNq3aC
 
 Demo for weight sensor [Link](https://drive.google.com/file/d/17DasnVO54pVgVvfpmCNwtu4HX-maE9oo/view?resourcekey)
 
+Final Demo video [Link](https://drive.google.com/file/d/1F4_8rtWstOP00Yl4eR2zZ_2A1QDoyMfh/view?resourcekey)
 
 ## - References
 [HX711 and stm32](https://github.com/nimaltd/HX711)   
