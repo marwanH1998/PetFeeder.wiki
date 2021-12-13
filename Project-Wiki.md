@@ -169,10 +169,10 @@ GND  -> GND
 
 
 
-## - System Design 1
+## - Initial System Design
 ![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/Untitled%20Diagram.jpg)
 
-## - System Design 2
+## - Final System Design
 ![alt text](https://raw.githubusercontent.com/marwanH1998/PetFeeder/main/pictures/Embedded.drawio.png)
 
 ## - Connections 1
